@@ -11,10 +11,9 @@ description: Yanwei Xie's academic homepage. Ph.D. student at Tianjin University
 canonical: https://xieyw1895.github.io
 
 # Links
-github_link: https://github.com/xieyw1895
 
 # Images
-avatar: https://avatars.githubusercontent.com/u/144028260?v=4
+avatar: ./assets/img/avatar.jpg
 
 # Theme settings
 enable_footnote: true
