@@ -1,0 +1,31 @@
+# Basic Information
+title: Yanwei Xie
+position: Ph.D. Student
+affiliation: Tianjin University
+affiliation_link: https://www.tju.edu.cn/
+email: xie_yw [at] tju.edu.cn
+
+# Search Engine Optimization
+keywords: Yanwei Xie, Tianjin University, recommendation systems, social simulation
+description: Yanwei Xie's academic homepage. Ph.D. student at Tianjin University, researching recommendation systems and LLM-based social simulation.
+canonical: https://xieyw1895.github.io
+
+# Links
+github_link: https://github.com/xieyw1895
+
+# Theme settings
+enable_footnote: true
+auto_dark_mode: true
+font: "Sans Serif"
+
+# GitHub Pages remote theme
+remote_theme: yaoyao-liu/minimal-light
+plugins:
+  - jekyll-remote-theme
+
+exclude:
+  - README.md
+  - DEPLOY_GUIDE.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
