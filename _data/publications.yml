@@ -1,0 +1,40 @@
+main:
+  - title: "From Clicks to Journeys: Empowering Advertising Text Generation with Social Simulator Guidance"
+    authors: "<strong>Yanwei Xie</strong> et al."
+    conference_short: "TMM"
+    conference: "IEEE Transactions on Multimedia, 2026."
+    notes: "SCI Q1 · CCF-A"
+
+  - title: "When Headlines Meet Minds: Empowering News Recommendations with Social Simulator"
+    authors: "<strong>Yanwei Xie</strong> et al."
+    conference_short: "ACM MM"
+    conference: "ACM International Conference on Multimedia, 2025."
+    notes: "CCF-A"
+
+  - title: "Next Chain Prediction: A Generative Recommendation Model with Sequence-Chain Attention"
+    authors: "<strong>Yanwei Xie</strong> et al."
+    conference_short: "TMM"
+    conference: "IEEE Transactions on Multimedia, 2025."
+    notes: "SCI Q1 · CCF-A"
+
+  - title: "Node Injection Based Adversarial Attack and Defense on Social Bot Detection"
+    authors: "<strong>Yanwei Xie</strong> et al."
+    conference_short: "TCSS"
+    conference: "IEEE Transactions on Computational Social Systems, 2025."
+    notes: "SCI Q2 · CCF-C"
+
+  - title: "Social Bot Detection on Twitter: Robustness Evaluation and Improvement"
+    authors: "An-an L., <strong>Yanwei Xie</strong>, Weizhi N., et al."
+    conference_short: "MS"
+    conference: "Multimedia Systems, 2024."
+
+  - title: "My Brother Helps Me: Adversarial Attack on Social Bot"
+    authors: "Lanjun W., Xinran Q., <strong>Yanwei Xie</strong>, et al."
+    conference_short: "ACM MM"
+    conference: "ACM International Conference on Multimedia, 2023."
+    notes: "CCF-A"
+
+  - title: "A Survey of Datasets for Information Diffusion Tasks"
+    authors: "Fuxia G., Xiaowen W., <strong>Yanwei Xie</strong>, et al."
+    conference_short: "arXiv"
+    conference: "arXiv preprint, 2025."
