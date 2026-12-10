@@ -32,4 +32,4 @@ Python · PyTorch · Linux · CUDA · Academic Writing · CET-6
 
 ---
 
-For academic inquiries and collaboration, please contact me at **xie_yw [at] tju.edu.cn**.
+For academic inquiries and collaboration, please contact me at **xie_yw@tju.edu.cn**.
