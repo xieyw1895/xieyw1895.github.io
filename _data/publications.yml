@@ -20,14 +20,14 @@ main:
   - title: "Next Chain Prediction: A Generative Recommendation Model with Sequence-Chain Attention"
     authors: "<strong>Yanwei Xie</strong> et al."
     conference_short: "TMM"
-    conference: "IEEE Transactions on Multimedia, 2025."
+    conference: "IEEE Transactions on Multimedia, 2026."
     notes: "SCI Q1 · CCF-A"
     doi: "https://doi.org/10.1109/TMM.2025.3623521"
 
   - title: "Node Injection-Based Adversarial Attack and Defense on Social Bot Detection"
     authors: "<strong>Yanwei Xie</strong> et al."
     conference_short: "TCSS"
-    conference: "IEEE Transactions on Computational Social Systems, 2025."
+    conference: "IEEE Transactions on Computational Social Systems, 2026."
     notes: "SCI Q2 · CCF-C"
     doi: "https://doi.org/10.1109/TCSS.2025.3599730"
 
