@@ -3,7 +3,7 @@ title: Yanwei Xie
 position: Ph.D. Student
 affiliation: Tianjin University
 affiliation_link: https://www.tju.edu.cn/
-email: xie_yw [at] tju.edu.cn
+email: xie_yw@tju.edu.cn
 
 # Search Engine Optimization
 keywords: Yanwei Xie, Tianjin University, recommendation systems, social simulation
@@ -12,6 +12,9 @@ canonical: https://xieyw1895.github.io
 
 # Links
 github_link: https://github.com/xieyw1895
+
+# Images
+avatar: https://avatars.githubusercontent.com/u/144028260?v=4
 
 # Theme settings
 enable_footnote: true
